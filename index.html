@@ -1,223 +1,274 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1171109042538538');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1171109042538538&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-
-
-
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Achadinhos de Ouro</title>
 <meta name="description" content="Grupo de ofertas Achadinhos de Ouro: achadinhos da Shopee, cupons de desconto e frete grátis em beleza, casa e moda.">
-<link rel="icon" type="image/jpeg" href="logo-achadinho-de-ouro.jpeg">
+<meta name="theme-color" content="#FCDCE2">
+<link rel="icon" type="image/jpeg" href="favicon.jpg">
+<link rel="apple-touch-icon" href="favicon.jpg">
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1171109042538538');
+fbq('track', 'PageView');
+</script>
+
+<link rel="preload" as="image" href="achadinhos-da-le.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&amp;display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&amp;display=swap">
 <style>
-body{margin:0;background:#FBF1EE}
-a{color:#241515}a:hover{color:#5A2A27}
-.btn:hover{background:#c90b5a !important}
-.btn-light:hover{background:#ffffff !important}
-.bolinha{display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:50%;background:#f50f6f;animation:brilho 1.6s ease-out infinite}
-@keyframes brilho{0%{box-shadow:0 0 0 0 rgba(245,15,111,.7)}70%,100%{box-shadow:0 0 0 10px rgba(245,15,111,0)}}
-@media (prefers-reduced-motion:reduce){.bolinha{animation:none}}
-.credito{color:#E6CFCA;text-decoration:none}
-.credito:hover,.credito:focus,.credito:active{color:#E6CFCA;text-decoration:underline}
+:root{
+  --rosa-fundo:#FDE4E8;
+  --rosa-painel:#FCDCE2;
+  --rosa:#B84A63;
+  --rosa-escuro:#963A50;
+  --rosa-texto:#C2607A;
+  --pink:#F50F6F;
+  --pink-escuro:#D40A5E;
+  --preto:#141010;
+  --texto:#4A3A3D;
+  --branco:#FFF;
+  --sombra:0 24px 60px rgba(150,58,80,.14);
+  --lateral:clamp(24px,6vw,110px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--rosa-fundo);color:var(--texto);font:17px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+h1,h2,p{margin:0}
+h1,h2{color:var(--preto);font-weight:800;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
+section{scroll-margin-top:16px}
+
+/* Moldura branca das fotos */
+.moldura{background:var(--branco);padding:clamp(8px,1.2vw,16px);box-shadow:var(--sombra)}
+.moldura img{width:100%;height:100%;object-fit:cover}
+
+.etiqueta{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--rosa-texto)}
+
+/* Botões */
+.btn{display:inline-block;background:var(--pink);color:var(--branco);text-decoration:none;padding:22px 48px;min-width:min(100%,360px);font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;text-align:center;box-shadow:0 12px 28px rgba(245,15,111,.35);transition:background .2s,transform .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover,.btn:focus-visible{background:var(--pink-escuro);transform:translateY(-2px);box-shadow:0 16px 34px rgba(245,15,111,.45)}
+.btn:active{transform:translateY(0)}
+.link-linha{display:inline-flex;align-items:center;gap:16px;color:var(--rosa-texto);text-decoration:none;font-size:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.link-linha::before{content:"";width:40px;height:1.5px;background:currentColor;transition:width .2s}
+.link-linha:hover{color:var(--rosa-escuro)}
+.link-linha:hover::before{width:56px}
+a:focus-visible{outline:2px solid var(--rosa);outline-offset:4px}
+
+/* Bolinha "ao vivo" */
+.bolinha{display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:50%;background:var(--rosa);vertical-align:middle;animation:brilho 1.6s ease-out infinite}
+@keyframes brilho{0%{box-shadow:0 0 0 0 rgba(184,74,99,.6)}70%,100%{box-shadow:0 0 0 10px rgba(184,74,99,0)}}
+
+/* ===== Blocos divididos (topo e final): branco à esquerda, rosa na diagonal à direita ===== */
+.dividido{position:relative;background:var(--branco);overflow:hidden;isolation:isolate}
+.dividido::before{content:"";position:absolute;z-index:-1;top:0;right:0;bottom:0;width:52%;background:var(--rosa-painel);clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+.grade{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,80px);align-items:center;max-width:1440px;margin:0 auto;padding:0 var(--lateral)}
+.lado-texto{display:flex;flex-direction:column;align-items:flex-start;gap:26px;padding-left:clamp(0px,4vw,56px)}
+
+/* Topo */
+.topo{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.cabecalho{padding-top:clamp(28px,4vw,56px)}
+.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--preto)}
+.marca img{width:46px;height:46px;border-radius:50%;box-shadow:0 4px 14px rgba(150,58,80,.2)}
+.marca span{font-weight:800;font-size:22px;letter-spacing:-.01em}
+.menu{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:clamp(18px,3vw,44px);padding-left:clamp(0px,4vw,56px)}
+.menu a{color:var(--rosa-texto);text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.menu a:hover{color:var(--rosa-escuro)}
+.topo .grade:last-child{flex:1;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(48px,6vw,88px)}
+.fotos{position:relative;aspect-ratio:1;width:100%;max-width:600px}
+.fotos .moldura{position:absolute}
+.foto-1{left:0;top:0;width:62%;aspect-ratio:4/5;z-index:1}
+.foto-1 img{object-position:left center}
+.foto-2{right:0;bottom:0;width:56%;aspect-ratio:1}
+h1{font-size:clamp(36px,4.6vw,68px);line-height:1.04}
+h1 em{color:var(--rosa)}
+.lado-texto p{max-width:480px;font-size:18px}
+.lado-texto .prova{font-size:15px;font-weight:600}
+.prova strong{color:var(--preto);font-weight:800}
+
+/* Seções do meio */
+.secao{padding:clamp(72px,9vw,120px) 24px}
+.branca{background:var(--branco)}
+.conteiner{max-width:1180px;margin:0 auto}
+.titulo-centro{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;margin-bottom:clamp(40px,5vw,64px)}
+.titulo-centro h2{font-size:clamp(30px,4vw,52px)}
+
+.sobre{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,7vw,104px);align-items:center}
+.sobre .moldura{aspect-ratio:4/5;width:100%;max-width:480px;justify-self:center}
+.sobre .moldura img{object-position:center 75%}
+.sobre-texto{display:flex;flex-direction:column;gap:22px}
+.sobre-texto h2{font-size:clamp(32px,4.4vw,58px)}
+.sobre-texto p{font-size:18px;max-width:500px}
+
+.ofertas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,64px);align-items:start}
+.lista{display:flex;flex-direction:column;gap:26px;margin:0;padding:0;list-style:none}
+.lista-titulo{font-size:26px;font-weight:800;color:var(--preto);line-height:1.2;margin-bottom:26px}
+.lista li{position:relative;padding-left:42px}
+.lista li::before{content:"";position:absolute;left:0;top:2px;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B84A63' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M7.5 12.5l3 3 6-6.5'/%3E%3C/svg%3E") no-repeat center/contain}
+.lista b,.passo b{display:block;font-size:18px;font-weight:700;color:var(--preto)}
+.lista span,.passo span{display:block;font-size:16px;line-height:1.55}
+.passos{background:var(--branco);padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:26px;box-shadow:var(--sombra)}
+.passo{display:flex;gap:20px;padding-bottom:24px;border-bottom:1px solid #F3D3DA}
+.passo-num{font-size:40px;font-weight:800;line-height:1;color:var(--rosa-texto);min-width:52px}
+.passo b{margin-bottom:4px}
+
+/* Final */
+.final .grade{padding-top:clamp(72px,9vw,128px);padding-bottom:clamp(72px,9vw,128px)}
+.final .moldura{aspect-ratio:1;width:100%;max-width:480px;justify-self:center}
+.final h2{font-size:clamp(32px,4.6vw,60px)}
+
+/* Rodapé */
+.rodape{padding:48px 24px 56px;border-top:1px solid #F3CBD4}
+.rodape .conteiner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.rodape-marca{font-weight:800;font-size:22px;color:var(--preto)}
+.rodape p{font-size:14px;max-width:560px}
+.rodape .credito{margin-top:10px;font-size:12px}
+.credito a{color:var(--rosa-texto);text-decoration:none;font-weight:700}
+.credito a:hover{text-decoration:underline}
+
+/* ===== Celular e tablet ===== */
+@media (max-width:900px){
+  .grade,.sobre,.ofertas{grid-template-columns:1fr}
+  .grade{row-gap:48px}
+  .lado-texto{padding-left:0}
+  /* branco em cima (texto) e rosa embaixo (fotos), com diagonal */
+  .dividido::before{display:none}
+  .topo{min-height:0}
+  .cabecalho{row-gap:18px}
+  .menu{justify-content:flex-start;padding-left:0;gap:20px}
+  .fotos,.final .moldura{order:2;margin:0 auto}
+  .final .moldura{position:relative;max-width:420px}
+  .fotos::before,.final .moldura::before{content:"";position:absolute;z-index:-1;left:-50vw;right:-50vw;top:-28px;bottom:-300px;background:var(--rosa-painel);clip-path:polygon(0 56px,100% 0,100% 100%,0 100%)}
+}
+@media (max-width:520px){
+  .marca span{font-size:19px}
+  .menu a{font-size:12px}
+  .btn{width:100%;padding:20px 24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .bolinha{animation:none}
+  .btn,.link-linha::before{transition:none}
+  .btn:hover,.btn:focus-visible{transform:none}
+}
 </style>
-<style>html{scroll-behavior:smooth}*{box-sizing:border-box}</style>
 </head>
 <body>
-<div style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #241515; background: #FBF1EE; width: 100%">
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1171109042538538&ev=PageView&noscript=1"></noscript>
 
-  <!-- NAV -->
-  <header style="background: #F3A097; padding: 20px 24px">
-    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-      <a href="#topo" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
-        <img src="logo-achadinho-de-ouro.jpeg" alt="Logo Achadinhos de Ouro" style="width: 44px; height: 44px; border-radius: 50%; object-fit: cover">
+<main>
+  <!-- TOPO -->
+  <section id="topo" class="dividido topo">
+    <header class="grade cabecalho">
+      <a href="#topo" class="marca">
+        <img src="favicon.jpg" width="46" height="46" alt="Logo Achadinhos de Ouro">
+        <span>Achadinhos de Ouro.</span>
       </a>
-      <nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px; font-size: 15px">
-        <a href="#sobre" style="text-decoration: none">Sobre</a>
-        <a href="#ofertas" style="text-decoration: none">O que tem no grupo</a>
+      <nav class="menu" aria-label="Menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#ofertas">O que tem no grupo</a>
+        <a href="#entrar">Entrar</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <!-- HERO -->
-  <section id="topo" style="background: #F3A097; padding: 72px 24px 88px; text-align: center">
-    <div style="max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 24px">
-      <h1 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(38px, 6vw, 72px); line-height: 1.08">Achadinhos de beleza com até 70% de desconto <em style="font-style: italic">em um só lugar</em></h1>
-      <p style="margin: 0; max-width: 520px; font-size: 18px; line-height: 1.6">Ofertas imperdíveis em um só lugar, com cupons exclusivos e descontos especiais!</p>
-      <a href="https://chat.whatsapp.com/E79PHb5Wjd8DKiwAovekxx?s=cl&p=i&iam=2" class="btn" style="margin-top: 8px; background: #f50f6f; color: #FBF1EE; text-decoration: none; padding: 22px clamp(20px, 6vw, 48px); font-size: 16px; text-align: center; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600">Quero entrar no grupo</a>
-      <p style="margin: 0; font-size: 16px; line-height: 1.5; font-weight: 500; text-wrap: balance"><span class="bolinha" aria-hidden="true"></span>Mais de <strong style="font-weight: 800">1.893 mulheres</strong> já economizam com o grupo</p>
+    <div class="grade">
+      <div class="fotos">
+        <div class="moldura foto-1">
+          <img src="achadinhos-da-le.jpg" width="960" height="960" fetchpriority="high" alt="Achadinhos da Lê: beleza, cuidados e bem-estar">
+        </div>
+        <div class="moldura foto-2">
+          <img src="mulher-com-sacolas.avif" width="740" height="493" alt="Mulher sorrindo segurando sacolas de compras">
+        </div>
+      </div>
+
+      <div class="lado-texto">
+        <h1>Achadinhos de beleza coreana com até 70% de desconto <em>em um só lugar</em></h1>
+        <p>Ofertas imperdíveis em um só lugar, com cupons exclusivos e descontos especiais!</p>
+        <a href="https://chat.whatsapp.com/E79PHb5Wjd8DKiwAovekxx?s=cl&p=i&iam=2" class="btn">Quero entrar no grupo</a>
+        <p class="prova"><span class="bolinha" aria-hidden="true"></span>Mais de <strong>1.893 mulheres</strong> já economizam com o grupo</p>
+      </div>
     </div>
   </section>
 
-  <!-- IMAGE BAND -->
-  <div style="background: linear-gradient(90deg, #F6D7E1, #ECCED8); height: clamp(240px, 66vw, 420px); overflow: hidden">
-    <img src="mulher-com-sacolas.avif" alt="Mulher sorrindo segurando sacolas de compras" style="width: 100%; height: 100%; object-fit: contain; display: block; -webkit-mask-image: linear-gradient(90deg, transparent calc(50% - min(50%, 315px)), #000 calc(50% - min(50%, 315px) + 60px), #000 calc(50% + min(50%, 315px) - 60px), transparent calc(50% + min(50%, 315px))); mask-image: linear-gradient(90deg, transparent calc(50% - min(50%, 315px)), #000 calc(50% - min(50%, 315px) + 60px), #000 calc(50% + min(50%, 315px) - 60px), transparent calc(50% + min(50%, 315px)))">
-  </div>
-
   <!-- SOBRE -->
-  <section id="sobre" style="background: #B97A74; padding: 96px 24px">
-    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
-      <div style="flex: 1 1 380px; min-width: 0">
-        <img src="sacola-rosa-com-cosmeticos-elegantes.png" alt="Sacola rosa cheia de cosméticos: perfume, batom, paleta de sombras, pincel e máscara de cílios" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 75%; border-radius: 24px; display: block">
+  <section id="sobre" class="secao branca">
+    <div class="conteiner sobre">
+      <div class="moldura">
+        <img src="sacola-rosa-com-cosmeticos.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Sacola rosa cheia de cosméticos: perfume, batom, paleta de sombras, pincel e máscara de cílios">
       </div>
-      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-        <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(32px, 4vw, 52px); line-height: 1.08">Que bom que você chegou.</h2>
-        <p style="margin: 0; font-size: 18px; line-height: 1.65; max-width: 500px">O Achadinhos de Ouro nasceu para quem ama se cuidar sem pesar no bolso. Todo dia eu garimpo os melhores produtos de beleza, casa e moda e compartilho só o que vale a pena.</p>
-        <p style="margin: 0; font-size: 18px; line-height: 1.65; max-width: 500px">Sem enrolação: preço bom, cupom na mão e link direto para comprar.</p>
-        <div><a href="#entrar" class="btn" style="display: inline-block; background: #f50f6f; color: #FBF1EE; text-decoration: none; padding: 16px 30px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600">Fazer parte</a></div>
+      <div class="sobre-texto">
+        <span class="etiqueta">Sobre</span>
+        <h2>Que bom que você chegou.</h2>
+        <p>O Achadinhos de Ouro nasceu para quem ama se cuidar sem pesar no bolso. Todo dia eu garimpo os melhores produtos de beleza, casa e moda e compartilho só o que vale a pena.</p>
+        <p>Sem enrolação: preço bom, cupom na mão e link direto para comprar.</p>
+        <a href="#entrar" class="link-linha">Fazer parte</a>
       </div>
     </div>
   </section>
 
   <!-- O QUE TEM NO GRUPO -->
-  <section id="ofertas" style="background: #E9C4BE; padding: 96px 24px">
-    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px">
-      <h2 style="margin: 0; text-align: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(30px, 4vw, 48px); line-height: 1.08">O que você encontra no grupo</h2>
-      <div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: flex-start">
-        <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
-          <p style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 23px; font-weight: 800">Tudo o que chega para você:</p>
-          
-            <div style="display: flex; gap: 16px; align-items: flex-start">
-              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
-              <div style="display: flex; flex-direction: column; gap: 4px">
-                <span style="font-size: 18px; font-weight: 600">Achadinhos incríveis de todos os lugares</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Os produtos mais desejados, com o melhor preço do momento.</span>
-              </div>
-            </div>
-          
-            <div style="display: flex; gap: 16px; align-items: flex-start">
-              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
-              <div style="display: flex; flex-direction: column; gap: 4px">
-                <span style="font-size: 18px; font-weight: 600">Descontos e cupons especiais</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Cupons fresquinhos para você aplicar na hora da compra.</span>
-              </div>
-            </div>
-          
-            <div style="display: flex; gap: 16px; align-items: flex-start">
-              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
-              <div style="display: flex; flex-direction: column; gap: 4px">
-                <span style="font-size: 18px; font-weight: 600">Casa, beleza, moda e muito mais</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">De maquiagem e skincare a utilidades para o dia a dia.</span>
-              </div>
-            </div>
-          
-            <div style="display: flex; gap: 16px; align-items: flex-start">
-              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
-              <div style="display: flex; flex-direction: column; gap: 4px">
-                <span style="font-size: 18px; font-weight: 600">Ofertas com frete grátis</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Economia completa, do produto até a entrega.</span>
-              </div>
-            </div>
-          
-            <div style="display: flex; gap: 16px; align-items: flex-start">
-              <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 2px"><circle cx="12" cy="12" r="10"></circle><path d="M7.5 12.5l3 3 6-6.5"></path></svg>
-              <div style="display: flex; flex-direction: column; gap: 4px">
-                <span style="font-size: 18px; font-weight: 600">Preços baixos de verdade</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Só entra no grupo o que realmente vale a pena.</span>
-              </div>
-            </div>
-          
+  <section id="ofertas" class="secao">
+    <div class="conteiner">
+      <div class="titulo-centro">
+        <span class="etiqueta">O grupo</span>
+        <h2>O que você encontra no grupo</h2>
+      </div>
+      <div class="ofertas">
+        <div>
+          <p class="lista-titulo">Tudo o que chega para você:</p>
+          <ul class="lista">
+            <li><b>Achadinhos incríveis de todos os lugares</b><span>Os produtos mais desejados, com o melhor preço do momento.</span></li>
+            <li><b>Descontos e cupons especiais</b><span>Cupons fresquinhos para você aplicar na hora da compra.</span></li>
+            <li><b>Casa, beleza, moda e muito mais</b><span>De maquiagem e skincare a utilidades para o dia a dia.</span></li>
+            <li><b>Ofertas com frete grátis</b><span>Economia completa, do produto até a entrega.</span></li>
+            <li><b>Preços baixos de verdade</b><span>Só entra no grupo o que realmente vale a pena.</span></li>
+          </ul>
         </div>
 
-        <div style="flex: 1 1 420px; min-width: 0; background: #FBF1EE; padding: 40px; display: flex; flex-direction: column; gap: 28px">
-          <p style="margin: 0; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 600; color: #8A5A12">Como funciona</p>
-          
-            <div style="display: flex; gap: 20px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px solid #E3CFCB">
-              <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 34px; font-weight: 800; line-height: 1; color: #B97A74; min-width: 40px">01</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <span style="font-size: 18px; font-weight: 600">Entre no grupo</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Toque no botão e participe gratuitamente.</span>
-              </div>
-            </div>
-          
-            <div style="display: flex; gap: 20px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px solid #E3CFCB">
-              <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 34px; font-weight: 800; line-height: 1; color: #B97A74; min-width: 40px">02</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <span style="font-size: 18px; font-weight: 600">Receba as ofertas</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Os achadinhos chegam direto no seu celular.</span>
-              </div>
-            </div>
-          
-            <div style="display: flex; gap: 20px; align-items: flex-start; padding-bottom: 24px; border-bottom: 1px solid #E3CFCB">
-              <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 34px; font-weight: 800; line-height: 1; color: #B97A74; min-width: 40px">03</span>
-              <div style="display: flex; flex-direction: column; gap: 6px">
-                <span style="font-size: 18px; font-weight: 600">Compre e economize</span>
-                <span style="font-size: 16px; line-height: 1.55; color: #4A2E2B">Use o link e o cupom e aproveite o desconto.</span>
-              </div>
-            </div>
-          <a href="https://chat.whatsapp.com/E79PHb5Wjd8DKiwAovekxx?s=cl&p=i&iam=2" class="btn" style="background: #f50f6f; color: #FBF1EE; text-decoration: none; padding: 16px 24px; text-align: center; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600">Entrar agora, é grátis</a>
+        <div class="passos">
+          <span class="etiqueta">Como funciona</span>
+          <div class="passo"><span class="passo-num">01</span><div><b>Entre no grupo</b><span>Toque no botão e participe gratuitamente.</span></div></div>
+          <div class="passo"><span class="passo-num">02</span><div><b>Receba as ofertas</b><span>Os achadinhos chegam direto no seu celular.</span></div></div>
+          <div class="passo"><span class="passo-num">03</span><div><b>Compre e economize</b><span>Use o link e o cupom e aproveite o desconto.</span></div></div>
+          <a href="https://chat.whatsapp.com/E79PHb5Wjd8DKiwAovekxx?s=cl&p=i&iam=2" class="btn">Entrar agora, é grátis</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- POR QUE PARTICIPAR -->
-  <section style="background: #FBF1EE; padding: 96px 24px">
-    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
-      <h2 style="margin: 0; text-align: center; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(30px, 4vw, 48px); line-height: 1.08">Por que participar</h2>
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
-        <div style="background: #F3A097; padding: 40px 32px; display: flex; flex-direction: column; gap: 16px">
-          <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
-          <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: 23px">Promoções exclusivas</h3>
-          <p style="margin: 0; font-size: 16px; line-height: 1.6">Ofertas relâmpago e cupons que você só fica sabendo por aqui.</p>
-        </div>
-        <div style="background: #E9C4BE; padding: 40px 32px; display: flex; flex-direction: column; gap: 16px">
-          <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13"></rect><path d="M3 12h18M12 8v13"></path><path d="M12 8c-2-4-6-4-6-1.5S10 8 12 8zM12 8c2-4 6-4 6-1.5S14 8 12 8z"></path></svg>
-          <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: 23px">Achadinhos incríveis</h3>
-          <p style="margin: 0; font-size: 16px; line-height: 1.6">Maquiagem, skincare, perfumes, casa e moda. tudo garimpado com carinho.</p>
-        </div>
-        <div style="background: #B97A74; padding: 40px 32px; display: flex; flex-direction: column; gap: 16px">
-          <svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#241515" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M8.5 15.5l7-7"></path><circle cx="9" cy="9" r="1.2"></circle><circle cx="15" cy="15" r="1.2"></circle></svg>
-          <h3 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: 23px">Economia de verdade</h3>
-          <p style="margin: 0; font-size: 16px; line-height: 1.6">Preços baixos e frete grátis para você economizar mais e comprar melhor.</p>
-        </div>
+  <!-- FINAL -->
+  <section id="entrar" class="dividido final">
+    <div class="grade">
+      <div class="moldura">
+        <img src="achadinhos-da-le.jpg" width="960" height="960" loading="lazy" decoding="async" alt="">
+      </div>
+      <div class="lado-texto">
+        <h2>Economize mais e compre melhor</h2>
+        <p>Entre no grupo Achadinhos de Ouro e receba as melhores ofertas todos os dias.</p>
+        <a href="https://chat.whatsapp.com/E79PHb5Wjd8DKiwAovekxx?s=cl&p=i&iam=2" class="btn">Entrar no grupo agora</a>
       </div>
     </div>
   </section>
+</main>
 
-
-  <!-- CTA FINAL -->
-  <section id="entrar" style="background: #F3A097; padding: 104px 24px; text-align: center">
-    <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 24px">
-      <img src="logo-achadinho-de-ouro.jpeg" alt="" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 4px solid #FBF1EE">
-      <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.02em; font-size: clamp(34px, 5vw, 60px); line-height: 1.08">Economize mais e compre melhor</h2>
-      <p style="margin: 0; font-size: 18px; line-height: 1.6; max-width: 480px">Entre no grupo Achadinhos de Ouro e receba as melhores ofertas todos os dias.</p>
-      <a href="https://chat.whatsapp.com/E79PHb5Wjd8DKiwAovekxx?s=cl&p=i&iam=2" class="btn" style="background: #f50f6f; color: #FBF1EE; text-decoration: none; padding: 18px 36px; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600">Entrar no grupo agora</a>
+<footer class="rodape">
+  <div class="conteiner">
+    <span class="rodape-marca">Achadinhos de Ouro.</span>
+    <div>
+      <p>Os preços, cupons e estoques podem mudar a qualquer momento. Este grupo divulga ofertas de lojas parceiras.</p>
+      <p class="credito">Site desenvolvido por <a href="https://wa.me/5514998382916" target="_blank" rel="noopener">Kauã Ferreira</a></p>
     </div>
-  </section>
+  </div>
+</footer>
 
-  <!-- RODAPÉ -->
-  <footer style="background: #241515; color: #F4E4E0; padding: 48px 24px">
-    <div style="max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px">
-      <span style="font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 21px; font-weight: 800">Achadinhos de Ouro</span>
-      <div style="max-width: 560px">
-        <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #E6CFCA">Os preços, cupons e estoques podem mudar a qualquer momento. Este grupo divulga ofertas de lojas parceiras.
-        </p>
-        <!-- Troque SEU-LINK-DO-WHATSAPP-AQUI pelo seu link. Exemplo: https://wa.me/5514998382916 -->
-        <p style="margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: #E6CFCA">Site desenvolvido por <a href="https://wa.me/5514998382916" class="credito" target="_blank" rel="noopener">Kauã Ferreira</a></p>
-      </div>
-    </div>
-  </footer>
-</div>
 <!-- Lead: pixel + API de Conversões (mesmo event_id; a Meta descarta a duplicata) -->
 <script>
 (function () {
