@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Achadinhos de Ouro</title>
 <meta name="description" content="Grupo de ofertas Achadinhos de Ouro: achadinhos de beleza coreana com até 70% de desconto, cupons exclusivos e frete grátis.">
-<meta name="theme-color" content="#FDE4E8">
+<meta name="theme-color" content="#12060A">
 <link rel="icon" type="image/jpeg" href="favicon.jpg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 
@@ -41,40 +41,45 @@ fbq('track', 'PageView');
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;background:linear-gradient(165deg,#12060A 0%,#24091A 55%,#0F0408 100%) fixed;color:var(--texto);font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 h1,h2,h3,p{margin:0}
 a:focus-visible{outline:2px solid var(--rosa);outline-offset:4px}
 
 /* Faixa de selos no topo */
-.selos{background:var(--preto);color:#F6D9DF;overflow:hidden;white-space:nowrap;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.selos{background:linear-gradient(90deg,#7A2A44,#D9879C,#F6C5D1,#D9879C,#7A2A44);color:#3A0F1D;overflow:hidden;white-space:nowrap;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
 .selos-trilho{display:inline-flex;gap:28px;padding:11px 0;animation:rolar 28s linear infinite}
 .selos-trilho span{display:inline-flex;gap:28px}
-.selos-trilho span::after{content:"✦";color:var(--pink)}
+.selos-trilho span::after{content:"✦";color:#7A2A44}
 @keyframes rolar{to{transform:translateX(-50%)}}
 
-.pagina{max-width:520px;margin:0 auto;padding:0 20px}
+.pagina{max-width:440px;margin:28px auto 40px;background:#FFF7F8;border-radius:24px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(217,135,156,.25)}
+.topo-cartao{position:relative;isolation:isolate;padding:0 22px 30px;background:radial-gradient(ellipse at 50% 0%,rgba(246,197,209,.22) 0%,transparent 60%),linear-gradient(165deg,#7A1236 0%,#B0204F 100%)}
+.corpo-cartao{padding:24px 20px 8px}
+@media (max-width:480px){.pagina{margin:0;border-radius:0}}
 
 /* Hero */
-.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;padding:36px 0 28px}
-.foto-perfil{width:128px;height:128px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--pink),#F7A8BC,var(--rosa));box-shadow:var(--sombra)}
-.foto-perfil img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--branco)}
-.nome{font-weight:800;font-size:15px;color:var(--preto);letter-spacing:.02em}
-.nome small{display:block;font-weight:600;font-size:12px;color:var(--rosa-texto);letter-spacing:.14em;text-transform:uppercase}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;padding:32px 0 0}
+.foto-perfil{width:120px;height:120px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#F6C5D1,#D9879C,#F6C5D1);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.foto-perfil img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #7A1236}
+.nome{font-weight:800;font-size:15px;color:var(--branco);letter-spacing:.02em}
+.nome small{display:block;font-weight:600;font-size:12px;color:#F6C5D1;letter-spacing:.14em;text-transform:uppercase}
 .olho{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--rosa-texto)}
-h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(30px,8.4vw,42px);line-height:1.12;color:var(--preto);text-wrap:balance}
-h1 em{color:var(--pink);font-style:italic}
-.sub{font-size:16px;max-width:440px}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,7.6vw,36px);line-height:1.15;color:var(--branco);text-wrap:balance}
+h1 em{color:#F6C5D1;font-style:italic}
+.sub{font-size:15px;max-width:380px;color:rgba(255,255,255,.82)}
+.topo-cartao .olho{color:#F6C5D1}
 
 /* Botão */
 .cta{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%}
-.btn{display:block;width:100%;background:var(--pink);color:var(--branco);text-decoration:none;padding:20px 24px;border-radius:999px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;text-align:center;box-shadow:0 12px 28px rgba(245,15,111,.38);animation:pulsar 2.2s ease-in-out infinite;transition:background .2s;-webkit-tap-highlight-color:transparent}
+.btn{display:block;width:100%;background:linear-gradient(135deg,#FF3D8B,var(--pink) 50%,var(--pink-escuro));color:var(--branco);text-decoration:none;padding:20px 24px;border-radius:999px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;text-align:center;box-shadow:0 12px 28px rgba(245,15,111,.38);animation:pulsar 2.2s ease-in-out infinite;transition:background .2s;-webkit-tap-highlight-color:transparent}
 .btn:hover,.btn:focus-visible{background:var(--pink-escuro)}
+.corpo-cartao>.cta{margin-bottom:16px}
 @keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
 .micro{font-size:12px;color:var(--rosa-texto);font-weight:600;letter-spacing:.06em}
 
 /* Vagas */
-.vagas{background:var(--branco);border-radius:20px;padding:18px 20px;box-shadow:var(--sombra);width:100%;text-align:left}
+.vagas{background:#FCEDF0;border:1px solid #F6D3DB;border-radius:16px;padding:16px 18px;width:100%;text-align:left}
 .vagas-topo{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
 .vagas-topo span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--texto)}
 .vagas-topo strong{font-size:22px;color:var(--preto)}
@@ -85,7 +90,7 @@ h1 em{color:var(--pink);font-style:italic}
 .vagas-rodape span:last-child{color:var(--texto);font-weight:600}
 
 /* Títulos de seção */
-.secao{padding:36px 0}
+.secao{padding:28px 0}
 .titulo{text-align:center;margin-bottom:20px}
 .titulo h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;line-height:1.15;color:var(--preto)}
 .titulo .olho{display:block;margin-bottom:8px}
@@ -98,8 +103,8 @@ h1 em{color:var(--pink);font-style:italic}
 
 /* Benefícios */
 .beneficios{display:flex;flex-direction:column;gap:14px}
-.beneficio{display:flex;gap:16px;align-items:flex-start;background:var(--branco);border-radius:20px;padding:20px;box-shadow:var(--sombra)}
-.beneficio .icone{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--painel);font-size:22px}
+.beneficio{display:flex;gap:16px;align-items:flex-start;background:#FCEDF0;border-left:3px solid #D9879C;border-radius:14px;padding:16px 18px}
+.beneficio .icone{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--branco);font-size:20px}
 .beneficio h3{font-size:17px;color:var(--preto);margin-bottom:4px}
 .beneficio p{font-size:14.5px;line-height:1.55}
 
@@ -112,7 +117,7 @@ h1 em{color:var(--pink);font-style:italic}
 .achado figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 12px;background:linear-gradient(transparent,rgba(20,16,16,.7));color:var(--branco);font-size:13px;font-weight:700}
 
 /* CTA final */
-.final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;background:var(--branco);border-radius:24px;padding:28px 20px;box-shadow:var(--sombra)}
+.final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;background:linear-gradient(180deg,#FCEDF0,#FFF7F8);border:1px solid #F6D3DB;border-radius:20px;padding:26px 18px}
 .final h2{font-family:'Playfair Display',Georgia,serif;font-size:26px;line-height:1.15;color:var(--preto)}
 .prova{font-size:14px;font-weight:600}
 .prova strong{color:var(--preto)}
@@ -120,7 +125,7 @@ h1 em{color:var(--pink);font-style:italic}
 @keyframes brilho{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%,100%{box-shadow:0 0 0 9px rgba(34,197,94,0)}}
 
 /* Rodapé */
-.rodape{text-align:center;padding:36px 20px 44px;font-size:12px;color:var(--texto)}
+.rodape{text-align:center;margin:8px 20px 0;padding:22px 0 28px;border-top:1px solid #F6D3DB;font-size:12px;color:var(--texto)}
 .rodape p+p{margin-top:8px}
 .rodape a{color:var(--rosa-texto);font-weight:700;text-decoration:none}
 .rodape a:hover{text-decoration:underline}
@@ -152,8 +157,8 @@ h1 em{color:var(--pink);font-style:italic}
 </div>
 
 <main class="pagina">
-  <!-- Hero -->
-  <section class="hero">
+  <!-- Topo do cartão (degradê) -->
+  <section class="topo-cartao hero">
     <div class="foto-perfil">
       <img src="favicon.jpg" width="128" height="128" fetchpriority="high" alt="Logo Achadinhos de Ouro">
     </div>
@@ -161,7 +166,10 @@ h1 em{color:var(--pink);font-style:italic}
     <span class="olho">✦ Grupo VIP de ofertas ✦</span>
     <h1>Achadinhos de beleza coreana com até 70% de desconto <em>em um só lugar</em></h1>
     <p class="sub">Ofertas imperdíveis com cupons exclusivos, frete grátis e link direto para comprar, chegando todo dia no seu WhatsApp.</p>
+  </section>
 
+  <!-- Corpo do cartão (claro) -->
+  <div class="corpo-cartao">
     <div class="cta">
       <a href="https://chat.whatsapp.com/FX46AcNI9yW4zY46UD816z?s=cl&p=i&iam=2" class="btn">Quero entrar no grupo VIP</a>
       <span class="micro">Gratuito · Cupons exclusivos · Sem spam</span>
@@ -172,7 +180,6 @@ h1 em{color:var(--pink);font-style:italic}
       <div class="barra" style="--p:62%"><i></i></div>
       <div class="vagas-rodape"><span>⚡ Esgotando rapidamente</span><span>62% preenchido</span></div>
     </div>
-  </section>
 
   <!-- Categorias -->
   <section class="secao" aria-labelledby="t-categorias">
@@ -236,12 +243,13 @@ h1 em{color:var(--pink);font-style:italic}
       <p class="prova"><span class="bolinha" aria-hidden="true"></span>Mais de <strong>1.893 mulheres</strong> já economizam com o grupo</p>
     </div>
   </section>
-</main>
+  </div>
 
-<footer class="rodape">
-  <p>Os preços, cupons e estoques podem mudar a qualquer momento. Este grupo divulga ofertas de lojas parceiras.</p>
-  <p>Site desenvolvido por <a href="https://wa.me/5514998382916" target="_blank" rel="noopener">Kauã Ferreira</a></p>
-</footer>
+  <footer class="rodape">
+    <p>Os preços, cupons e estoques podem mudar a qualquer momento. Este grupo divulga ofertas de lojas parceiras.</p>
+    <p>Site desenvolvido por <a href="https://wa.me/5514998382916" target="_blank" rel="noopener">Kauã Ferreira</a></p>
+  </footer>
+</main>
 
 <!-- Tela de redirecionamento -->
 <div class="aguarde" id="aguarde" role="dialog" aria-modal="true" aria-labelledby="aguarde-t">
