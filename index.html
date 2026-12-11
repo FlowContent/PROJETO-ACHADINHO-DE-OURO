@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Achadinhos de Ouro</title>
-<meta name="description" content="Grupo de ofertas Achadinhos de Ouro: achadinhos da Shopee, cupons de desconto e frete grátis em beleza, casa e moda.">
-<meta name="theme-color" content="#FCDCE2">
+<meta name="description" content="Grupo de ofertas Achadinhos de Ouro: achadinhos de beleza coreana com até 70% de desconto, cupons exclusivos e frete grátis.">
+<meta name="theme-color" content="#FDE4E8">
 <link rel="icon" type="image/jpeg" href="favicon.jpg">
 <link rel="apple-touch-icon" href="favicon.jpg">
 
@@ -20,14 +20,14 @@ fbq('init', '1171109042538538');
 fbq('track', 'PageView');
 </script>
 
-<link rel="preload" as="image" href="achadinhos-da-le.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="favicon.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&amp;family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap">
 <style>
 :root{
-  --rosa-fundo:#FDE4E8;
-  --rosa-painel:#FCDCE2;
+  --fundo:#FDE4E8;
+  --painel:#FCDCE2;
   --rosa:#B84A63;
   --rosa-escuro:#963A50;
   --rosa-texto:#C2607A;
@@ -36,238 +36,220 @@ fbq('track', 'PageView');
   --preto:#141010;
   --texto:#4A3A3D;
   --branco:#FFF;
-  --sombra:0 24px 60px rgba(150,58,80,.14);
-  --lateral:clamp(24px,6vw,110px);
+  --linha:#F3CBD4;
+  --sombra:0 18px 44px rgba(150,58,80,.14);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--rosa-fundo);color:var(--texto);font:17px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
-h1,h2,p{margin:0}
-h1,h2{color:var(--preto);font-weight:800;letter-spacing:-.02em;line-height:1.08;text-wrap:balance}
-section{scroll-margin-top:16px}
-
-/* Moldura branca das fotos */
-.moldura{background:var(--branco);padding:clamp(8px,1.2vw,16px);box-shadow:var(--sombra)}
-.moldura img{width:100%;height:100%;object-fit:cover}
-
-.etiqueta{font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--rosa-texto)}
-
-/* Botões */
-.btn{display:inline-block;background:var(--pink);color:var(--branco);text-decoration:none;padding:22px 48px;min-width:min(100%,360px);font-size:15px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;text-align:center;box-shadow:0 12px 28px rgba(245,15,111,.35);transition:background .2s,transform .2s,box-shadow .2s;-webkit-tap-highlight-color:transparent}
-.btn:hover,.btn:focus-visible{background:var(--pink-escuro);transform:translateY(-2px);box-shadow:0 16px 34px rgba(245,15,111,.45)}
-.btn:active{transform:translateY(0)}
-.link-linha{display:inline-flex;align-items:center;gap:16px;color:var(--rosa-texto);text-decoration:none;font-size:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
-.link-linha::before{content:"";width:40px;height:1.5px;background:currentColor;transition:width .2s}
-.link-linha:hover{color:var(--rosa-escuro)}
-.link-linha:hover::before{width:56px}
+h1,h2,h3,p{margin:0}
 a:focus-visible{outline:2px solid var(--rosa);outline-offset:4px}
 
-/* Bolinha "ao vivo" */
-.bolinha{display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:50%;background:var(--rosa);vertical-align:middle;animation:brilho 1.6s ease-out infinite}
-@keyframes brilho{0%{box-shadow:0 0 0 0 rgba(184,74,99,.6)}70%,100%{box-shadow:0 0 0 10px rgba(184,74,99,0)}}
+/* Faixa de selos no topo */
+.selos{background:var(--preto);color:#F6D9DF;overflow:hidden;white-space:nowrap;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.selos-trilho{display:inline-flex;gap:28px;padding:11px 0;animation:rolar 28s linear infinite}
+.selos-trilho span{display:inline-flex;gap:28px}
+.selos-trilho span::after{content:"✦";color:var(--pink)}
+@keyframes rolar{to{transform:translateX(-50%)}}
 
-/* ===== Blocos divididos (topo e final): branco à esquerda, rosa na diagonal à direita ===== */
-.dividido{position:relative;background:var(--branco);overflow:hidden;isolation:isolate}
-.dividido::before{content:"";position:absolute;z-index:-1;top:0;right:0;bottom:0;width:52%;background:var(--rosa-painel);clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
-.grade{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(32px,5vw,80px);align-items:center;max-width:1440px;margin:0 auto;padding:0 var(--lateral)}
-.lado-texto{display:flex;flex-direction:column;align-items:flex-start;gap:26px;padding-left:clamp(0px,4vw,56px)}
+.pagina{max-width:520px;margin:0 auto;padding:0 20px}
 
-/* Topo */
-.topo{min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-.cabecalho{padding-top:clamp(28px,4vw,56px)}
-.marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--preto)}
-.marca img{width:46px;height:46px;border-radius:50%;box-shadow:0 4px 14px rgba(150,58,80,.2)}
-.marca span{font-weight:800;font-size:22px;letter-spacing:-.01em}
-.menu{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:clamp(18px,3vw,44px);padding-left:clamp(0px,4vw,56px)}
-.menu a{color:var(--rosa-texto);text-decoration:none;font-size:14px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
-.menu a:hover{color:var(--rosa-escuro)}
-.topo .grade:last-child{flex:1;padding-top:clamp(32px,5vw,64px);padding-bottom:clamp(48px,6vw,88px)}
-.fotos{position:relative;aspect-ratio:1;width:100%;max-width:600px}
-.fotos .moldura{position:absolute}
-.foto-1{left:0;top:0;width:62%;aspect-ratio:4/5;z-index:1}
-.foto-1 img{object-position:left center}
-.foto-2{right:0;bottom:0;width:56%;aspect-ratio:1}
-h1{font-size:clamp(36px,4.6vw,68px);line-height:1.04}
-h1 em{color:var(--rosa)}
-.lado-texto p{max-width:480px;font-size:18px}
-.lado-texto .prova{font-size:15px;font-weight:600}
-.prova strong{color:var(--preto);font-weight:800}
+/* Hero */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;padding:36px 0 28px}
+.foto-perfil{width:128px;height:128px;border-radius:50%;padding:5px;background:linear-gradient(135deg,var(--pink),#F7A8BC,var(--rosa));box-shadow:var(--sombra)}
+.foto-perfil img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--branco)}
+.nome{font-weight:800;font-size:15px;color:var(--preto);letter-spacing:.02em}
+.nome small{display:block;font-weight:600;font-size:12px;color:var(--rosa-texto);letter-spacing:.14em;text-transform:uppercase}
+.olho{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--rosa-texto)}
+h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(30px,8.4vw,42px);line-height:1.12;color:var(--preto);text-wrap:balance}
+h1 em{color:var(--pink);font-style:italic}
+.sub{font-size:16px;max-width:440px}
 
-/* Seções do meio */
-.secao{padding:clamp(72px,9vw,120px) 24px}
-.branca{background:var(--branco)}
-.conteiner{max-width:1180px;margin:0 auto}
-.titulo-centro{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;margin-bottom:clamp(40px,5vw,64px)}
-.titulo-centro h2{font-size:clamp(30px,4vw,52px)}
+/* Botão */
+.cta{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%}
+.btn{display:block;width:100%;background:var(--pink);color:var(--branco);text-decoration:none;padding:20px 24px;border-radius:999px;font-size:15px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;text-align:center;box-shadow:0 12px 28px rgba(245,15,111,.38);animation:pulsar 2.2s ease-in-out infinite;transition:background .2s;-webkit-tap-highlight-color:transparent}
+.btn:hover,.btn:focus-visible{background:var(--pink-escuro)}
+@keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+.micro{font-size:12px;color:var(--rosa-texto);font-weight:600;letter-spacing:.06em}
 
-.sobre{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,7vw,104px);align-items:center}
-.sobre .moldura{aspect-ratio:4/5;width:100%;max-width:480px;justify-self:center}
-.sobre .moldura img{object-position:center 75%}
-.sobre-texto{display:flex;flex-direction:column;gap:22px}
-.sobre-texto h2{font-size:clamp(32px,4.4vw,58px)}
-.sobre-texto p{font-size:18px;max-width:500px}
+/* Vagas */
+.vagas{background:var(--branco);border-radius:20px;padding:18px 20px;box-shadow:var(--sombra);width:100%;text-align:left}
+.vagas-topo{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.vagas-topo span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--texto)}
+.vagas-topo strong{font-size:22px;color:var(--preto)}
+.vagas-topo strong small{font-size:14px;color:var(--rosa-texto);font-weight:600}
+.barra{height:10px;border-radius:99px;background:#F8DDE3;overflow:hidden}
+.barra i{display:block;height:100%;width:var(--p,62%);border-radius:inherit;background:linear-gradient(90deg,var(--rosa),var(--pink))}
+.vagas-rodape{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;font-weight:700;color:var(--pink)}
+.vagas-rodape span:last-child{color:var(--texto);font-weight:600}
 
-.ofertas{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,5vw,64px);align-items:start}
-.lista{display:flex;flex-direction:column;gap:26px;margin:0;padding:0;list-style:none}
-.lista-titulo{font-size:26px;font-weight:800;color:var(--preto);line-height:1.2;margin-bottom:26px}
-.lista li{position:relative;padding-left:42px}
-.lista li::before{content:"";position:absolute;left:0;top:2px;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B84A63' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M7.5 12.5l3 3 6-6.5'/%3E%3C/svg%3E") no-repeat center/contain}
-.lista b,.passo b{display:block;font-size:18px;font-weight:700;color:var(--preto)}
-.lista span,.passo span{display:block;font-size:16px;line-height:1.55}
-.passos{background:var(--branco);padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:26px;box-shadow:var(--sombra)}
-.passo{display:flex;gap:20px;padding-bottom:24px;border-bottom:1px solid #F3D3DA}
-.passo-num{font-size:40px;font-weight:800;line-height:1;color:var(--rosa-texto);min-width:52px}
-.passo b{margin-bottom:4px}
+/* Títulos de seção */
+.secao{padding:36px 0}
+.titulo{text-align:center;margin-bottom:20px}
+.titulo h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;line-height:1.15;color:var(--preto)}
+.titulo .olho{display:block;margin-bottom:8px}
 
-/* Final */
-.final .grade{padding-top:clamp(72px,9vw,128px);padding-bottom:clamp(72px,9vw,128px)}
-.final .moldura{aspect-ratio:1;width:100%;max-width:480px;justify-self:center}
-.final h2{font-size:clamp(32px,4.6vw,60px)}
+/* Faixa de categorias (carrossel) */
+.carrossel{overflow:hidden;margin:0 -20px;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.carrossel-trilho{display:flex;gap:12px;width:max-content;animation:rolar 24s linear infinite}
+.chip{display:flex;align-items:center;gap:10px;background:var(--branco);border-radius:16px;padding:10px 18px 10px 10px;box-shadow:0 8px 20px rgba(150,58,80,.1);font-weight:700;font-size:14px;color:var(--preto);white-space:nowrap}
+.chip b{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--painel);font-size:20px}
+
+/* Benefícios */
+.beneficios{display:flex;flex-direction:column;gap:14px}
+.beneficio{display:flex;gap:16px;align-items:flex-start;background:var(--branco);border-radius:20px;padding:20px;box-shadow:var(--sombra)}
+.beneficio .icone{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:var(--painel);font-size:22px}
+.beneficio h3{font-size:17px;color:var(--preto);margin-bottom:4px}
+.beneficio p{font-size:14.5px;line-height:1.55}
+
+/* Achados */
+.achados{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.achado{position:relative;border-radius:18px;overflow:hidden;background:var(--branco);box-shadow:var(--sombra);aspect-ratio:4/5}
+.achado img{width:100%;height:100%;object-fit:cover}
+.achado:first-child{grid-column:span 2;aspect-ratio:16/11}
+.achado .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--rosa);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:99px}
+.achado figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 12px;background:linear-gradient(transparent,rgba(20,16,16,.7));color:var(--branco);font-size:13px;font-weight:700}
+
+/* CTA final */
+.final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;background:var(--branco);border-radius:24px;padding:28px 20px;box-shadow:var(--sombra)}
+.final h2{font-family:'Playfair Display',Georgia,serif;font-size:26px;line-height:1.15;color:var(--preto)}
+.prova{font-size:14px;font-weight:600}
+.prova strong{color:var(--preto)}
+.bolinha{display:inline-block;width:9px;height:9px;margin-right:8px;border-radius:50%;background:#22C55E;vertical-align:middle;animation:brilho 1.6s ease-out infinite}
+@keyframes brilho{0%{box-shadow:0 0 0 0 rgba(34,197,94,.6)}70%,100%{box-shadow:0 0 0 9px rgba(34,197,94,0)}}
 
 /* Rodapé */
-.rodape{padding:48px 24px 56px;border-top:1px solid #F3CBD4}
-.rodape .conteiner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
-.rodape-marca{font-weight:800;font-size:22px;color:var(--preto)}
-.rodape p{font-size:14px;max-width:560px}
-.rodape .credito{margin-top:10px;font-size:12px}
-.credito a{color:var(--rosa-texto);text-decoration:none;font-weight:700}
-.credito a:hover{text-decoration:underline}
+.rodape{text-align:center;padding:36px 20px 44px;font-size:12px;color:var(--texto)}
+.rodape p+p{margin-top:8px}
+.rodape a{color:var(--rosa-texto);font-weight:700;text-decoration:none}
+.rodape a:hover{text-decoration:underline}
 
-/* ===== Celular e tablet ===== */
-@media (max-width:900px){
-  .grade,.sobre,.ofertas{grid-template-columns:1fr}
-  .grade{row-gap:48px}
-  .lado-texto{padding-left:0}
-  /* branco em cima (texto) e rosa embaixo (fotos), com diagonal */
-  .dividido::before{display:none}
-  .topo{min-height:0}
-  .cabecalho{row-gap:18px}
-  .menu{justify-content:flex-start;padding-left:0;gap:20px}
-  .fotos,.final .moldura{order:2;margin:0 auto}
-  .final .moldura{position:relative;max-width:420px}
-  .fotos::before,.final .moldura::before{content:"";position:absolute;z-index:-1;left:-50vw;right:-50vw;top:-28px;bottom:-300px;background:var(--rosa-painel);clip-path:polygon(0 56px,100% 0,100% 100%,0 100%)}
-}
-@media (max-width:520px){
-  .marca span{font-size:19px}
-  .menu a{font-size:12px}
-  .btn{width:100%;padding:20px 24px}
-}
+/* Tela "Aguarde" */
+.aguarde{position:fixed;inset:0;z-index:50;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;background:rgba(253,228,232,.97);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.aguarde.ativo{display:flex}
+.aguarde h2{font-family:'Playfair Display',Georgia,serif;font-size:28px;color:var(--preto)}
+.contador{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;border:4px solid var(--painel);border-top-color:var(--pink);font-size:30px;font-weight:800;color:var(--preto);animation:girar 1s linear infinite}
+.contador span{animation:girar 1s linear infinite reverse}
+@keyframes girar{to{transform:rotate(360deg)}}
+.aguarde a{font-size:13px;color:var(--rosa-texto);font-weight:700}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .bolinha{animation:none}
-  .btn,.link-linha::before{transition:none}
-  .btn:hover,.btn:focus-visible{transform:none}
+  .selos-trilho,.carrossel-trilho,.btn,.bolinha,.contador,.contador span{animation:none}
 }
 </style>
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1171109042538538&ev=PageView&noscript=1"></noscript>
 
-<main>
-  <!-- TOPO -->
-  <section id="topo" class="dividido topo">
-    <header class="grade cabecalho">
-      <a href="#topo" class="marca">
-        <img src="favicon.jpg" width="46" height="46" alt="Logo Achadinhos de Ouro">
-        <span>Achadinhos de Ouro.</span>
-      </a>
-      <nav class="menu" aria-label="Menu">
-        <a href="#sobre">Sobre</a>
-        <a href="#ofertas">O que tem no grupo</a>
-        <a href="#entrar">Entrar</a>
-      </nav>
-    </header>
+<!-- Faixa de selos -->
+<div class="selos" aria-label="Grupo exclusivo, ofertas de até 70% e vagas limitadas">
+  <div class="selos-trilho" aria-hidden="true">
+    <span>Grupo Exclusivo · Achadinhos de Ouro</span><span>Até 70% de desconto · Cupons todo dia</span><span>Vagas limitadas · Entre agora</span>
+    <span>Grupo Exclusivo · Achadinhos de Ouro</span><span>Até 70% de desconto · Cupons todo dia</span><span>Vagas limitadas · Entre agora</span>
+  </div>
+</div>
 
-    <div class="grade">
-      <div class="fotos">
-        <div class="moldura foto-1">
-          <img src="achadinhos-da-le.jpg" width="960" height="960" fetchpriority="high" alt="Achadinhos da Lê: beleza, cuidados e bem-estar">
-        </div>
-        <div class="moldura foto-2">
-          <img src="mulher-com-sacolas.avif" width="740" height="493" alt="Mulher sorrindo segurando sacolas de compras">
-        </div>
-      </div>
+<main class="pagina">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="foto-perfil">
+      <img src="favicon.jpg" width="128" height="128" fetchpriority="high" alt="Logo Achadinhos de Ouro">
+    </div>
+    <p class="nome">Achadinhos de Ouro<small>Beleza · Casa · Moda</small></p>
+    <span class="olho">✦ Grupo VIP de ofertas ✦</span>
+    <h1>Achadinhos de beleza coreana com até 70% de desconto <em>em um só lugar</em></h1>
+    <p class="sub">Ofertas imperdíveis com cupons exclusivos, frete grátis e link direto para comprar, chegando todo dia no seu WhatsApp.</p>
 
-      <div class="lado-texto">
-        <h1>Achadinhos de beleza coreana com até 70% de desconto <em>em um só lugar</em></h1>
-        <p>Ofertas imperdíveis em um só lugar, com cupons exclusivos e descontos especiais!</p>
-        <a href="https://chat.whatsapp.com/FX46AcNI9yW4zY46UD816z?s=cl&p=i&iam=2" class="btn">Quero entrar no grupo</a>
-        <p class="prova"><span class="bolinha" aria-hidden="true"></span>Mais de <strong>1.893 mulheres</strong> já economizam com o grupo</p>
+    <div class="cta">
+      <a href="https://chat.whatsapp.com/FX46AcNI9yW4zY46UD816z?s=cl&p=i&iam=2" class="btn">Quero entrar no grupo VIP</a>
+      <span class="micro">Gratuito · Cupons exclusivos · Sem spam</span>
+    </div>
+
+    <div class="vagas">
+      <div class="vagas-topo"><span>Vagas disponíveis</span><strong>19<small> / 50</small></strong></div>
+      <div class="barra" style="--p:62%"><i></i></div>
+      <div class="vagas-rodape"><span>⚡ Esgotando rapidamente</span><span>62% preenchido</span></div>
+    </div>
+  </section>
+
+  <!-- Categorias -->
+  <section class="secao" aria-labelledby="t-categorias">
+    <div class="titulo"><span class="olho">✦ No grupo ✦</span><h2 id="t-categorias">Achados em destaque</h2></div>
+    <div class="carrossel">
+      <div class="carrossel-trilho">
+        <span class="chip"><b>🧴</b>Skincare coreano</span>
+        <span class="chip"><b>💄</b>Maquiagem</span>
+        <span class="chip"><b>🏠</b>Casa</span>
+        <span class="chip"><b>👗</b>Moda</span>
+        <span class="chip"><b>🎟️</b>Cupons</span>
+        <span class="chip"><b>🚚</b>Frete grátis</span>
+        <span class="chip" aria-hidden="true"><b>🧴</b>Skincare coreano</span>
+        <span class="chip" aria-hidden="true"><b>💄</b>Maquiagem</span>
+        <span class="chip" aria-hidden="true"><b>🏠</b>Casa</span>
+        <span class="chip" aria-hidden="true"><b>👗</b>Moda</span>
+        <span class="chip" aria-hidden="true"><b>🎟️</b>Cupons</span>
+        <span class="chip" aria-hidden="true"><b>🚚</b>Frete grátis</span>
       </div>
     </div>
   </section>
 
-  <!-- SOBRE -->
-  <section id="sobre" class="secao branca">
-    <div class="conteiner sobre">
-      <div class="moldura">
-        <img src="sacola-rosa-com-cosmeticos.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Sacola rosa cheia de cosméticos: perfume, batom, paleta de sombras, pincel e máscara de cílios">
-      </div>
-      <div class="sobre-texto">
-        <span class="etiqueta">Sobre</span>
-        <h2>Que bom que você chegou.</h2>
-        <p>O Achadinhos de Ouro nasceu para quem ama se cuidar sem pesar no bolso. Todo dia eu garimpo os melhores produtos de beleza, casa e moda e compartilho só o que vale a pena.</p>
-        <p>Sem enrolação: preço bom, cupom na mão e link direto para comprar.</p>
-        <a href="#entrar" class="link-linha">Fazer parte</a>
-      </div>
+  <!-- Benefícios -->
+  <section class="secao" aria-labelledby="t-beneficios" style="padding-top:0">
+    <div class="titulo"><span class="olho">✦ Por que entrar ✦</span><h2 id="t-beneficios">O que chega para você</h2></div>
+    <div class="beneficios">
+      <div class="beneficio"><span class="icone">✨</span><div><h3>Achadinhos de todos os lugares</h3><p>Os produtos mais desejados, com o melhor preço do momento. Só entra o que realmente vale a pena.</p></div></div>
+      <div class="beneficio"><span class="icone">🎟️</span><div><h3>Cupons e frete grátis</h3><p>Cupons fresquinhos para aplicar na hora da compra e economia completa, do produto até a entrega.</p></div></div>
+      <div class="beneficio"><span class="icone">🔔</span><div><h3>Ofertas em primeira mão</h3><p>Os achadinhos chegam direto no seu celular, antes de esgotar. Você compra antes de todo mundo.</p></div></div>
     </div>
   </section>
 
-  <!-- O QUE TEM NO GRUPO -->
-  <section id="ofertas" class="secao">
-    <div class="conteiner">
-      <div class="titulo-centro">
-        <span class="etiqueta">O grupo</span>
-        <h2>O que você encontra no grupo</h2>
-      </div>
-      <div class="ofertas">
-        <div>
-          <p class="lista-titulo">Tudo o que chega para você:</p>
-          <ul class="lista">
-            <li><b>Achadinhos incríveis de todos os lugares</b><span>Os produtos mais desejados, com o melhor preço do momento.</span></li>
-            <li><b>Descontos e cupons especiais</b><span>Cupons fresquinhos para você aplicar na hora da compra.</span></li>
-            <li><b>Casa, beleza, moda e muito mais</b><span>De maquiagem e skincare a utilidades para o dia a dia.</span></li>
-            <li><b>Ofertas com frete grátis</b><span>Economia completa, do produto até a entrega.</span></li>
-            <li><b>Preços baixos de verdade</b><span>Só entra no grupo o que realmente vale a pena.</span></li>
-          </ul>
-        </div>
-
-        <div class="passos">
-          <span class="etiqueta">Como funciona</span>
-          <div class="passo"><span class="passo-num">01</span><div><b>Entre no grupo</b><span>Toque no botão e participe gratuitamente.</span></div></div>
-          <div class="passo"><span class="passo-num">02</span><div><b>Receba as ofertas</b><span>Os achadinhos chegam direto no seu celular.</span></div></div>
-          <div class="passo"><span class="passo-num">03</span><div><b>Compre e economize</b><span>Use o link e o cupom e aproveite o desconto.</span></div></div>
-          <a href="https://chat.whatsapp.com/FX46AcNI9yW4zY46UD816z?s=cl&p=i&iam=2" class="btn">Entrar agora, é grátis</a>
-        </div>
-      </div>
+  <!-- Achados -->
+  <section class="secao" aria-labelledby="t-achados" style="padding-top:0">
+    <div class="titulo"><span class="olho">✦ Achados ✦</span><h2 id="t-achados">Beleza, casa e moda sem pesar no bolso</h2></div>
+    <div class="achados">
+      <figure class="achado" style="margin:0">
+        <img src="achadinhos-da-le.jpg" width="960" height="960" loading="lazy" decoding="async" alt="Achadinhos de beleza, cuidados e bem-estar">
+        <span class="tag">✦ Achado</span>
+        <figcaption>Beleza coreana com até 70% off</figcaption>
+      </figure>
+      <figure class="achado" style="margin:0">
+        <img src="sacola-rosa-com-cosmeticos.jpg" width="800" height="1200" loading="lazy" decoding="async" alt="Sacola rosa cheia de cosméticos">
+        <span class="tag">✦ Achado</span>
+        <figcaption>Maquiagem e skincare</figcaption>
+      </figure>
+      <figure class="achado" style="margin:0">
+        <img src="mulher-com-sacolas.avif" width="740" height="493" loading="lazy" decoding="async" alt="Mulher sorrindo segurando sacolas de compras">
+        <span class="tag">✦ Achado</span>
+        <figcaption>Cupons e frete grátis</figcaption>
+      </figure>
     </div>
   </section>
 
-  <!-- FINAL -->
-  <section id="entrar" class="dividido final">
-    <div class="grade">
-      <div class="moldura">
-        <img src="achadinhos-da-le.jpg" width="960" height="960" loading="lazy" decoding="async" alt="">
-      </div>
-      <div class="lado-texto">
-        <h2>Economize mais e compre melhor</h2>
-        <p>Entre no grupo Achadinhos de Ouro e receba as melhores ofertas todos os dias.</p>
-        <a href="https://chat.whatsapp.com/FX46AcNI9yW4zY46UD816z?s=cl&p=i&iam=2" class="btn">Entrar no grupo agora</a>
-      </div>
+  <!-- CTA final -->
+  <section class="secao" style="padding-top:0">
+    <div class="final">
+      <h2>Economize mais e compre melhor</h2>
+      <p>Entre no grupo e receba as melhores ofertas todos os dias. É grátis.</p>
+      <a href="https://chat.whatsapp.com/FX46AcNI9yW4zY46UD816z?s=cl&p=i&iam=2" class="btn">Entrar no grupo agora</a>
+      <p class="prova"><span class="bolinha" aria-hidden="true"></span>Mais de <strong>1.893 mulheres</strong> já economizam com o grupo</p>
     </div>
   </section>
 </main>
 
 <footer class="rodape">
-  <div class="conteiner">
-    <span class="rodape-marca">Achadinhos de Ouro.</span>
-    <div>
-      <p>Os preços, cupons e estoques podem mudar a qualquer momento. Este grupo divulga ofertas de lojas parceiras.</p>
-      <p class="credito">Site desenvolvido por <a href="https://wa.me/5514998382916" target="_blank" rel="noopener">Kauã Ferreira</a></p>
-    </div>
-  </div>
+  <p>Os preços, cupons e estoques podem mudar a qualquer momento. Este grupo divulga ofertas de lojas parceiras.</p>
+  <p>Site desenvolvido por <a href="https://wa.me/5514998382916" target="_blank" rel="noopener">Kauã Ferreira</a></p>
 </footer>
+
+<!-- Tela de redirecionamento -->
+<div class="aguarde" id="aguarde" role="dialog" aria-modal="true" aria-labelledby="aguarde-t">
+  <div class="contador"><span id="aguarde-n">3</span></div>
+  <h2 id="aguarde-t">Aguarde um instante...</h2>
+  <p>Você está sendo direcionada para o grupo.</p>
+  <a id="aguarde-link" href="#">Não abriu? Toque aqui</a>
+</div>
 
 <!-- Lead: pixel + API de Conversões (mesmo event_id; a Meta descarta a duplicata) -->
 <script>
@@ -289,7 +271,7 @@ h1 em{color:var(--rosa)}
   var last = 0;
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href*="chat.whatsapp.com"]');
-    if (!a || Date.now() - last < 1500) return;
+    if (!a || a.id === 'aguarde-link' || Date.now() - last < 1500) return;
     last = Date.now();
     var eventId = newId();
     if (window.fbq) fbq('track', 'Lead', { content_name: 'Entrar no grupo' }, { eventID: eventId });
@@ -299,6 +281,32 @@ h1 em{color:var(--rosa)}
       fetch(CAPI_URL, { method: 'POST', body: body, keepalive: true, headers: { 'Content-Type': 'text/plain' } }).catch(function () {});
     }
   }, true);
+})();
+
+/* Tela "Aguarde um instante" com contagem de 3 s antes de abrir o grupo */
+(function () {
+  var tela = document.getElementById('aguarde');
+  var num = document.getElementById('aguarde-n');
+  var link = document.getElementById('aguarde-link');
+  var timer;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a.btn[href*="chat.whatsapp.com"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    var destino = a.href, n = 3;
+    link.href = destino;
+    num.textContent = n;
+    tela.classList.add('ativo');
+    clearInterval(timer);
+    timer = setInterval(function () {
+      n -= 1;
+      if (n > 0) { num.textContent = n; return; }
+      clearInterval(timer);
+      location.href = destino;
+    }, 1000);
+  });
+  // Ao voltar pelo botão "voltar" do celular, esconde a tela
+  window.addEventListener('pageshow', function () { tela.classList.remove('ativo'); clearInterval(timer); });
 })();
 </script>
 </body>
